@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" style="-fx-padding: 20;"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.hw14.controller.DateController">
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <Label text="Date Format:"/>
+        <ComboBox fx:id="formatCombo"/>
+    </HBox>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <Label text="Selected Date:"/>
+        <Label fx:id="selectedDateLabel" style="-fx-font-weight: bold;"/>
+    </HBox>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <Label text="Pick Date:"/>
+        <DatePicker fx:id="datePicker"/>
+    </HBox>
+
+    <Separator/>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <Label text="Number (x):"/>
+        <TextField fx:id="xField" promptText="Enter a number"/>
+    </HBox>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <Label text="Direction:"/>
+        <RadioButton fx:id="afterRadio"  text="After"  toggleGroup="$dirGroup"/>
+        <RadioButton fx:id="beforeRadio" text="Before" toggleGroup="$dirGroup"/>
+    </HBox>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <Label text="Unit:"/>
+        <RadioButton fx:id="daysRadio"   text="Days"   toggleGroup="$unitGroup"/>
+        <RadioButton fx:id="monthsRadio" text="Months" toggleGroup="$unitGroup"/>
+        <RadioButton fx:id="yearsRadio"  text="Years"  toggleGroup="$unitGroup"/>
+    </HBox>
+
+    <Label fx:id="errorLabel" style="-fx-text-fill: red;"/>
+    <Button fx:id="applyBtn" text="Apply" onAction="#handleApply"/>
+
+    <Separator/>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <Label text="Result Date:"/>
+        <Label fx:id="resultLabel" style="-fx-font-weight: bold;"/>
+    </HBox>
+</VBox>
